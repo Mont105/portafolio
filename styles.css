@@ -4,11 +4,17 @@
     box-sizing: border-box;
 }
 
+body {
+    min-height: 100vh;
+    background: linear-gradient(160deg, #1a1a3e 0%, #0f0c29 100%);
+    color: #e0e0e0;
+}
+
 .navbar {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background: #b3acac;
+    background: #0f0c29;
     padding: 15px 30px;
     color: #fff;
 }
@@ -20,7 +26,7 @@
 }
 
 .logo-iniciales {
-    background: #c0392b;
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
     color: #fff;
     font-family: "Sekuya", system-ui;
     font-weight: 400;
@@ -29,20 +35,13 @@
     border-radius: 4px;
 }
 
-.logo-nombre {
-    font-family: "Sekuya", system-ui;
-    font-weight: 400;
-    font-size: 18px;
-    color: #000000;
-}
-
 .navlinks {
     display: flex;
     gap: 25px;
 }
 
 .navlinks a {
-    color: #ff000091;
+    color: #d6d6ee;
     text-decoration: none;
     font-family: "Playwrite IE", cursive;
     font-weight: 300;
@@ -51,7 +50,7 @@
 }
 
 .navlinks a:hover {
-    color: #2bff00;
+    color: #e67e22;
 }
 
 .cuerpo {
@@ -121,7 +120,6 @@
 
 .sobre-mi {
     padding: 60px 50px;
-    background: #1a1a3e;
 }
 
 .sobre-mi-header {
@@ -282,7 +280,6 @@
 /* seccion de proyectos */
 .seccion-proyectos {
     padding: 70px 50px 60px;
-    background: linear-gradient(160deg, #1a1a3e 0%, #0f0c29 100%);
     color: #e0e0e0;
 }
 
@@ -434,7 +431,6 @@
 /* seccion de certificados */
 .seccion-certificados {
     padding: 70px 50px 60px;
-    background: linear-gradient(160deg, #0f0c29 0%, #1a1a3e 40%, #24243e 100%);
     color: #e0e0e0;
 }
 
@@ -504,7 +500,6 @@
 /* seccion de contacto */
 .seccion-contacto {
     padding: 70px 50px 60px;
-    background: linear-gradient(160deg, #24243e 0%, #1a1a3e 100%);
 }
 
 .contacto-encabezado {
@@ -671,7 +666,6 @@
 
 /* pie de pagina */
 .pie-pagina {
-    background: #1a1a3e;
     padding: 30px 50px 20px;
     color: #ffffff;
 }
