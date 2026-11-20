@@ -1,42 +1,33 @@
-# Portafolio de Victor Muñoz
+# Portafolio
 
-## Descripción
+Sitio estático con mi portafolio de ciberseguridad y desarrollo. Presenta quién soy, dos proyectos con su repositorio, mi certificación en informática y un formulario de contacto.
 
-Portafolio profesional de Victor Muñoz, estudiante de la carrera de Ciberseguridad y egresado electricidad de Concepción (Chile).
-El sitio web muestra sus habilidades técnicas, proyectos enfocados en seguridad, certificaciones y experiencia profesional.
+## Contenido
 
-El portafolio incluye secciones como:
-- Sobre mí: Biografía y datos personales
-- Habilidades: Competencias técnicas, informáticas y eléctricas
-- Proyectos: 6 proyectos de seguridad incluyendo herramientas de análisis de malware, encriptación y gestión de inventario
-- Certificados: Certificación en informática
-- Contacto: Formulario de contacto e información
+- Presentación y "Sobre mí".
+- Proyectos: [MontHunter](https://github.com/Mont105/mont-hunter), una herramienta de análisis de malware en Python, y [CyberShield](https://github.com/Mont105/cybershield-django), un sitio hecho con Django.
+- Certificados.
+- Contacto: el formulario abre el cliente de correo con el mensaje ya escrito.
 
-## Tecnologías Utilizadas
+## Tecnologías
 
-- **HTML5**: Estructura semántica del sitio
-- **CSS3**: Estilos modernos con gradientes, flexbox, grid, animaciones y diseño responsivo
-- **JavaScript**: el formulario de contacto arma un correo con los datos ingresados (`script.js`)
-- **Google Fonts**: Tipografías personalizadas (Sekuya, Playwrite IE, Open Sans, Miranda Sans)
-- **Diseño Responsivo**: Optimizado para móviles con media queries
+- HTML5 con etiquetas semánticas.
+- CSS3 con gradientes, flexbox, grid, animaciones y diseño adaptable a móviles mediante media queries.
+- JavaScript para el formulario de contacto (`script.js`).
+- Tipografías de Google Fonts.
 
-## Capturas de Pantalla
+## Estructura
 
-<img width="327" height="342" alt="image" src="https://github.com/user-attachments/assets/e16bb02c-d6ed-4852-807e-b11a7bcdc6bb" />
-Como se muestra en esta imagen, el index.html está seccionado en cada parte del portafolio, dando así una mejor lectura y comprensión del código HTML.
+- `index.html`: el contenido de la página, dividido en secciones comentadas.
+- `styles.css`: los estilos, en el mismo orden que el HTML.
+- `script.js`: el envío del formulario por correo.
+- `images/`: la foto de perfil.
 
-<img width="192" height="115" alt="image" src="https://github.com/user-attachments/assets/b6a46314-b460-4ff8-b04a-167755fcc0d3" />
-Al igual que en el HTML, para una mejor lectura se comentó cada sección para saber de manera más clara qué parte del CSS corresponde a cada sección del HTML. Esto con el fin de mejorar la comprensión y mantenibilidad del código CSS.
+## Cómo ejecutarlo
 
-## Cómo Ejecutar
+1. Descarga o clona el repositorio.
+2. Abre `index.html` en cualquier navegador.
 
-1. Descarga o clona el repositorio
-2. Abre el archivo `index.html` en cualquier navegador web moderno
-3. El sitio es estático y no requiere servidor. El formulario de contacto abre el cliente de correo del visitante
-
-## Autor
-
-**Victor Muñoz**
-- GitHub: [Mont105](https://github.com/Mont105)
+No necesita servidor. Para que el formulario funcione, el equipo del visitante debe tener una aplicación de correo configurada.
 
 © 2026 Victor Muñoz

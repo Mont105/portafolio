@@ -5,8 +5,8 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portafolio | Victor Muñoz</title>
-    <meta name="description" content="Portafolio de Victor Muñoz: estudiante de Ciberseguridad, automatización con Python y Go, proyectos de seguridad.">
+    <title>Portafolio | Ciberseguridad y automatización</title>
+    <meta name="description" content="Portafolio de un estudiante de Ciberseguridad: automatización con Python, análisis de malware y desarrollo web.">
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,7 +21,6 @@
     <nav class="navbar">
         <div class="logo">
             <span class="logo-iniciales">VM</span>
-            <span class="logo-nombre">Victor Muñoz</span>
         </div>
         <div class="navlinks">
             <a href="#sobre-mi">Sobre mí</a>
@@ -36,15 +35,15 @@
         <section class="cuerpo">
             <div class="contenido">
                 <h1 class="saludo">
-                    Hola, soy <span class="nombre-destacado">Victor Muñoz</span>
+                    Estudiante de <span class="nombre-destacado">Ciberseguridad</span>
                 </h1>
-                <p class="subtitulo">Estudiante de Ciberseguridad</p>
+                <p class="subtitulo">Automatización con Python, análisis de malware y desarrollo web</p>
                 <p class="descripcion">
-                    Fanático de la automatización mediante Python y Go, adicionalmente soy electricista certificado y egresado
+                    Me gusta automatizar con Python y Go. También soy electricista certificado y egresado.
                 </p>
             </div>
             <div class="imagen-container">
-                <img src="images/io.jpeg" alt="Fotografía de perfil de Victor Muñoz" width="180" height="180">
+                <img src="images/io.jpeg" alt="Fotografía de perfil" width="180" height="180">
             </div>
         </section>
         <!-- sobre mi info + datos personales-->
@@ -55,15 +54,20 @@
             <div class="sobre-mi-contenido">
                 <article class="sobre-mi-bio">
                     <p>
-                        Soy estudiante de Ciberseguridad y electricista en mando medio, desde muy
-                        pequeño me gustaba el mundo de la informatica, por lo que siempre busque algun campo que me
-                        gustara dentro de esta area y de todas las que probe la Ciberseguridad es lo que más me atrajo
-                        por la complejidad que tiene y la cantidad de campos que abarca.
+                        Estudio Ingeniería en Ciberseguridad y soy electricista de mando medio. Desde pequeño me gustó
+                        la informática, probé varias áreas y me quedé con la ciberseguridad por su complejidad y por
+                        la cantidad de campos que abarca.
                     </p>
                     <p>
-                        Actualmente me encuentro aprendiendo <em>HTML5, CSS3</em>, esto debido a un ramo de la
-                        universidad, aprovechando de recordar algo ya olvidado y mejorando ademas en este campo para
-                        saber de mejor manera la arquitectura que màs adelante me tocara comprometer
+                        Programo sobre todo en <em>Python</em>. Con él hice MontHunter, una herramienta que analiza
+                        binarios sospechosos: extrae indicadores de compromiso, aplica reglas YARA, calcula un puntaje
+                        de riesgo y puede ejecutar la muestra en un sandbox QEMU. También armé CyberShield, un sitio en
+                        <em>Django</em> con filtros, un formulario validado y un panel de administración. En ambos
+                        escribo pruebas automáticas.
+                    </p>
+                    <p>
+                        He trabajado además con TypeScript (NestJS en el backend y React en la interfaz), Kotlin en
+                        Android y SQL, y en la universidad estoy reforzando HTML y CSS.
                     </p>
                 </article>
 
@@ -85,95 +89,41 @@
                 <p class="proyectos-subtitulo">Algunos de mis trabajos</p>
             </div>
             <div class="contenedor-proyectos">
-                <!-- Proyecto 1 -->
                 <article class="tarjeta-proyecto">
                     <figure class="proyecto-figura">
                         <div class="proyecto-imagen placeholder-1">
                             <span class="emoji-icono">🛡️</span>
                         </div>
                         <figcaption class="proyecto-info">
-                            <span class="proyecto-categoria">Triaje de Malware</span>
+                            <span class="proyecto-categoria">Análisis de malware</span>
                             <h3 class="proyecto-nombre">MontHunter</h3>
-                            <p class="proyecto-descripcion">Herramienta CLI para el análisis estático de binarios
-                                automatiza la extracción de payloads, consolidación de IOCs y escaneo con reglas YARA.
+                            <p class="proyecto-descripcion">
+                                Herramienta de línea de comandos que analiza binarios e instaladores sospechosos.
+                                Extrae indicadores de compromiso, aplica reglas YARA y firmas con etiquetas MITRE
+                                ATT&amp;CK, calcula un puntaje de riesgo y genera un reporte HTML. Incluye un sandbox
+                                QEMU para el análisis dinámico.
                             </p>
+                            <p class="proyecto-tecnologias">Python · YARA · QEMU/KVM · pytest</p>
+                            <a href="https://github.com/Mont105/mont-hunter" class="proyecto-enlace">Ver repositorio &rarr;</a>
                         </figcaption>
                     </figure>
                 </article>
 
-                <!-- Proyecto 2 -->
-                <article class="tarjeta-proyecto">
-                    <figure class="proyecto-figura">
-                        <div class="proyecto-imagen placeholder-2">
-                            <span class="emoji-icono">🔐</span>
-                        </div>
-                        <figcaption class="proyecto-info">
-                            <span class="proyecto-categoria">Criptografía Aplicada</span>
-                            <h3 class="proyecto-nombre">DecryptX</h3>
-                            <p class="proyecto-descripcion">Aplicación Android basada en WebView para la fusión y
-                                descifrado de payloads mediante el protocolo Fernet, implementando AES-128 en modo CBC y
-                                firmas HMAC-SHA256.</p>
-                        </figcaption>
-                    </figure>
-                </article>
-
-                <!-- Proyecto 3 -->
                 <article class="tarjeta-proyecto">
                     <figure class="proyecto-figura">
                         <div class="proyecto-imagen placeholder-3">
-                            <span class="emoji-icono">🔐</span>
+                            <span class="emoji-icono">🌐</span>
                         </div>
                         <figcaption class="proyecto-info">
-                            <span class="proyecto-categoria">Bot de Discord</span>
-                            <h3 class="proyecto-nombre">Bot de encriptacion</h3>
-                            <p class="proyecto-descripcion">Encripta mensajes para enviarlos mediante un algoritmo hecho
-                                con Fernet</p>
-                        </figcaption>
-                    </figure>
-                </article>
-
-                <!-- Proyecto 4 -->
-                <article class="tarjeta-proyecto">
-                    <figure class="proyecto-figura">
-                        <div class="proyecto-imagen placeholder-4">
-                            <span class="emoji-icono">🔑</span>
-                        </div>
-                        <figcaption class="proyecto-info">
-                            <span class="proyecto-categoria">Seguridad y Criptografía</span>
-                            <h3 class="proyecto-nombre">Encriptador Fernet</h3>
-                            <p class="proyecto-descripcion">Herramienta CLI en Python que permite encriptar y
-                                desencriptar mensajes mediante un algoritmo personalizado basado en Fernet.</p>
-                        </figcaption>
-                    </figure>
-                </article>
-
-                <!-- Proyecto 5 -->
-                <article class="tarjeta-proyecto">
-                    <figure class="proyecto-figura">
-                        <div class="proyecto-imagen placeholder-5">
-                            <span class="emoji-icono">📦</span>
-                        </div>
-                        <figcaption class="proyecto-info">
-                            <span class="proyecto-categoria">Sistema Web - Control de Stock</span>
-                            <h3 class="proyecto-nombre">Inventario de bodega</h3>
-                            <p class="proyecto-descripcion">Plataforma fullstack para la gestión de bodegas, registro de
-                                libros y control de movimientos con escáner integrado.</p>
-                        </figcaption>
-                    </figure>
-                </article>
-
-                <!-- Proyecto 6 -->
-                <article class="tarjeta-proyecto">
-                    <figure class="proyecto-figura">
-                        <div class="proyecto-imagen placeholder-6">
-                            <span class="emoji-icono">📚</span>
-                        </div>
-                        <figcaption class="proyecto-info">
-                            <span class="proyecto-categoria">Blog</span>
-                            <h3 class="proyecto-nombre">Blog semántico</h3>
-                            <p class="proyecto-descripcion">Proyecto de clase para primeros contactos con HTML y CSS3
+                            <span class="proyecto-categoria">Desarrollo web</span>
+                            <h3 class="proyecto-nombre">CyberShield</h3>
+                            <p class="proyecto-descripcion">
+                                Sitio en Django para una empresa de servicios de ciberseguridad. Tiene un catálogo con
+                                filtros por categoría y etiqueta, un formulario de contacto con validaciones, un panel
+                                de administración y 22 pruebas automáticas.
                             </p>
-                            <a href="https://mont105.github.io/mi-blog-semantico/" class="proyecto-enlace">Ver sitio &rarr;</a>
+                            <p class="proyecto-tecnologias">Python · Django · SQLite</p>
+                            <a href="https://github.com/Mont105/cybershield-django" class="proyecto-enlace">Ver repositorio &rarr;</a>
                         </figcaption>
                     </figure>
                 </article>
@@ -265,10 +215,6 @@
     <!-- pie de pagina -->
     <footer class="pie-pagina">
         <div class="pie-contenido">
-            <div class="pie-izquierda">
-                <span class="pie-iniciales">VM</span>
-                <span class="pie-nombre">Victor Muñoz</span>
-            </div>
             <div class="pie-redes">
                 <a href="https://github.com/Mont105" class="pie-red-enlace">GH</a>
             </div>
