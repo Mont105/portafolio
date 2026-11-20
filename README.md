@@ -16,6 +16,7 @@ El portafolio incluye secciones como:
 
 - **HTML5**: Estructura semántica del sitio
 - **CSS3**: Estilos modernos con gradientes, flexbox, grid, animaciones y diseño responsivo
+- **JavaScript**: el formulario de contacto arma un correo con los datos ingresados (`script.js`)
 - **Google Fonts**: Tipografías personalizadas (Sekuya, Playwrite IE, Open Sans, Miranda Sans)
 - **Diseño Responsivo**: Optimizado para móviles con media queries
 
@@ -31,11 +32,11 @@ Al igual que en el HTML, para una mejor lectura se comentó cada sección para s
 
 1. Descarga o clona el repositorio
 2. Abre el archivo `index.html` en cualquier navegador web moderno
-3. El sitio es completamente autocontenido y no requiere servidor
+3. El sitio es estático y no requiere servidor. El formulario de contacto abre el cliente de correo del visitante
 
 ## Autor
 
-**Mont**
-- Ubicación: Chile
+**Victor Muñoz**
+- GitHub: [Mont105](https://github.com/Mont105)
 
 © 2026 Victor Muñoz

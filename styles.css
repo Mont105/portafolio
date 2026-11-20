@@ -4,18 +4,7 @@
     box-sizing: border-box;
 }
 
-.sekuya {
-    font-family: "Sekuya", system-ui;
-    font-weight: 400;
-    font-style: normal;
-}
 
-.playwrite-ie {
-    font-family: "Playwrite IE", cursive;
-    font-optical-sizing: auto;
-    font-weight: 300;
-    font-style: normal;
-}
 
 .navbar {
     display: flex;
@@ -385,6 +374,7 @@
 }
 
 .barra-nivel-relleno {
+    width: calc(var(--nivel, 0) * 1%);
     height: 100%;
     border-radius: 20px;
     background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
@@ -746,12 +736,6 @@
     box-shadow: 0 14px 40px rgba(0, 0, 0, 0.45);
 }
 
-.certificado-pdf {
-    width: 100%;
-    height: 400px;
-    border: none;
-    display: block;
-}
 
 .certificado-nombre {
     font-family: "Open Sans", sans-serif;
@@ -772,9 +756,7 @@
         grid-template-columns: 1fr;
     }
 
-    .certificado-pdf {
-        height: 300px;
-    }
+    
 }
 
 /* seccion de contacto */
@@ -1059,4 +1041,11 @@
     color: #a9a9c4;
     text-align: center;
     padding: 0 16px 16px;
+}
+
+.formulario-nota {
+    font-family: "Open Sans", sans-serif;
+    font-size: 12px;
+    color: #8a8aa8;
+    margin-top: 10px;
 }

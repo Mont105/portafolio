@@ -102,7 +102,7 @@
                             <td>Básico</td>
                             <td>
                                 <div class="barra-nivel">
-                                    <div class="barra-nivel-relleno" style="width: 25%;" data-nivel="25"></div>
+                                    <div class="barra-nivel-relleno" style="--nivel: 25"></div>
                                 </div>
                             </td>
                         </tr>
@@ -111,7 +111,7 @@
                             <td>Medio</td>
                             <td>
                                 <div class="barra-nivel">
-                                    <div class="barra-nivel-relleno" style="width: 50%;" data-nivel="50"></div>
+                                    <div class="barra-nivel-relleno" style="--nivel: 50"></div>
                                 </div>
                             </td>
                         </tr>
@@ -120,7 +120,7 @@
                             <td>Avanzado</td>
                             <td>
                                 <div class="barra-nivel">
-                                    <div class="barra-nivel-relleno barra-avanzado" style="width: 90%;" data-nivel="90">
+                                    <div class="barra-nivel-relleno barra-avanzado" style="--nivel: 90">
                                     </div>
                                 </div>
                             </td>
@@ -130,7 +130,7 @@
                             <td>Medio</td>
                             <td>
                                 <div class="barra-nivel">
-                                    <div class="barra-nivel-relleno" style="width: 50%;" data-nivel="50"></div>
+                                    <div class="barra-nivel-relleno" style="--nivel: 50"></div>
                                 </div>
                             </td>
                         </tr>
@@ -139,7 +139,7 @@
                             <td>Medio</td>
                             <td>
                                 <div class="barra-nivel">
-                                    <div class="barra-nivel-relleno" style="width: 50%;" data-nivel="50"></div>
+                                    <div class="barra-nivel-relleno" style="--nivel: 50"></div>
                                 </div>
                             </td>
                         </tr>
@@ -148,7 +148,7 @@
                             <td>Medio</td>
                             <td>
                                 <div class="barra-nivel">
-                                    <div class="barra-nivel-relleno" style="width: 50%;" data-nivel="50"></div>
+                                    <div class="barra-nivel-relleno" style="--nivel: 50"></div>
                                 </div>
                             </td>
                         </tr>
@@ -325,7 +325,7 @@
         </div>
 
         <div class="contacto-contenido">
-            <form class="formulario-contacto" action="#" method="post">
+            <form class="formulario-contacto" action="#" data-destino="victor.munoz.dev@protonmail.com">
                 <div class="formulario-fila">
                     <div class="formulario-grupo">
                         <label for="nombre" class="formulario-etiqueta">Nombre completo</label>
@@ -357,6 +357,7 @@
                 </div>
 
                 <button type="submit" class="formulario-boton">Enviar mensaje</button>
+                <p class="formulario-nota">Se abrirá tu aplicación de correo con el mensaje listo para enviar.</p>
             </form>
 
             <!-- tarjeta de informacion de contacto -->
@@ -365,7 +366,7 @@
                 <ul class="contacto-lista">
                     <li class="contacto-item">
                         <span class="contacto-icono">📧</span>
-                        <span>victor.munoz.dev@protonmail.com</span>
+                        <a href="mailto:victor.munoz.dev@protonmail.com" class="contacto-enlace">victor.munoz.dev@protonmail.com</a>
                     </li>
                     <li class="contacto-item">
                         <span class="contacto-icono">📍</span>
@@ -394,6 +395,7 @@
         <p class="pie-copyright">&copy; 2026 Victor Muñoz. Todos los derechos reservados.</p>
     </footer>
 
+    <script src="script.js" defer></script>
 </body>
 
 </html>
