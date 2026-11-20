@@ -2,14 +2,14 @@
 
 ## Descripción
 
-Portafolio profesional de Victor Muñoz, estudiante de 21 años de la carrera ciberseguridad y egresado electricidad de Concepción (Chile).
+Portafolio profesional de Victor Muñoz, estudiante de la carrera de Ciberseguridad y egresado electricidad de Concepción (Chile).
 El sitio web muestra sus habilidades técnicas, proyectos enfocados en seguridad, certificaciones y experiencia profesional.
 
 El portafolio incluye secciones como:
 - Sobre mí: Biografía y datos personales
 - Habilidades: Competencias técnicas, informáticas y eléctricas
 - Proyectos: 6 proyectos de seguridad incluyendo herramientas de análisis de malware, encriptación y gestión de inventario
-- Certificados: Certificación IT y eléctricas
+- Certificados: Certificación en informática
 - Contacto: Formulario de contacto e información
 
 ## Tecnologías Utilizadas
