@@ -53,6 +53,38 @@ body {
     color: #e67e22;
 }
 
+.navlinks {
+    align-items: center;
+}
+
+.selector-idioma {
+    display: flex;
+    border: 1px solid rgba(214, 214, 238, 0.35);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.idioma-boton {
+    background: transparent;
+    border: none;
+    color: #d6d6ee;
+    font-family: "Open Sans", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 4px 10px;
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s;
+}
+
+.idioma-boton:hover {
+    color: #e67e22;
+}
+
+.idioma-boton.activo {
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+    color: #fff;
+}
+
 .cuerpo {
     display: flex;
     align-items: center;
@@ -456,7 +488,7 @@ body {
 
 .contenedor-certificados {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(280px, 380px));
     gap: 28px;
     margin-bottom: 40px;
 }

@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portafolio | Ciberseguridad y automatización</title>
-    <meta name="description" content="Portafolio de un estudiante de Ciberseguridad: automatización con Python, análisis de malware y desarrollo web.">
+    <title data-es="Portafolio | Ciberseguridad y automatización">Portfolio | Cybersecurity and automation</title>
+    <meta name="description" content="Portfolio of a cybersecurity student: Python automation, malware analysis and web development.">
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,10 +23,14 @@
             <span class="logo-iniciales">VM</span>
         </div>
         <div class="navlinks">
-            <a href="#sobre-mi">Sobre mí</a>
-            <a href="#proyectos">Proyectos</a>
-            <a href="#certificados">Certificados</a>
-            <a href="#contacto">Contacto</a>
+            <a href="#sobre-mi" data-es="Sobre mí">About me</a>
+            <a href="#proyectos" data-es="Proyectos">Projects</a>
+            <a href="#certificados" data-es="Certificados">Certificates</a>
+            <a href="#contacto" data-es="Contacto">Contact</a>
+            <div class="selector-idioma" role="group" aria-label="Language">
+                <button type="button" class="idioma-boton activo" data-lang="en" aria-pressed="true">EN</button>
+                <button type="button" class="idioma-boton" data-lang="es" aria-pressed="false">ES</button>
+            </div>
         </div>
     </nav>
 
@@ -34,50 +38,33 @@
         <!-- presentacion -->
         <section class="cuerpo">
             <div class="contenido">
-                <h1 class="saludo">
-                    Estudiante de <span class="nombre-destacado">Ciberseguridad</span>
-                </h1>
-                <p class="subtitulo">Automatización con Python, análisis de malware y desarrollo web</p>
-                <p class="descripcion">
-                    Me gusta automatizar con Python y Go.
-                </p>
+                <h1 class="saludo" data-es='Estudiante de <span class="nombre-destacado">Ciberseguridad</span>'><span class="nombre-destacado">Cybersecurity</span> student</h1>
+                <p class="subtitulo" data-es="Automatización con Python, análisis de malware y desarrollo web">Python automation, malware analysis and web development</p>
+                <p class="descripcion" data-es="Me gusta automatizar con Python y Go.">I like to automate things with Python and Go.</p>
             </div>
             <div class="imagen-container">
-                <img src="images/io.jpeg" alt="Fotografía de perfil" width="180" height="180">
+                <img src="images/io.jpeg" alt="Profile photo" data-es-alt="Fotografía de perfil" width="180" height="180">
             </div>
         </section>
         <!-- sobre mi info + datos personales-->
         <section class="sobre-mi" id="sobre-mi">
             <div class="sobre-mi-header">
-                <h2 class="sobre-mi-titulo">Sobre Mí</h2>
+                <h2 class="sobre-mi-titulo" data-es="Sobre Mí">About Me</h2>
             </div>
             <div class="sobre-mi-contenido">
                 <article class="sobre-mi-bio">
-                    <p>
-                        Estudio Ingeniería en Ciberseguridad. Desde pequeño me gustó
-                        la informática, probé varias áreas y me quedé con la ciberseguridad por su complejidad y por
-                        la cantidad de campos que abarca.
-                    </p>
-                    <p>
-                        Programo sobre todo en <em>Python</em>. Con él hice MontHunter, una herramienta que analiza
-                        binarios sospechosos: extrae indicadores de compromiso, aplica reglas YARA, calcula un puntaje
-                        de riesgo y puede ejecutar la muestra en un sandbox QEMU. También armé CyberShield, un sitio en
-                        <em>Django</em> con filtros, un formulario validado y un panel de administración. En ambos
-                        escribo pruebas automáticas.
-                    </p>
-                    <p>
-                        He trabajado además con TypeScript (NestJS en el backend y React en la interfaz), Kotlin en
-                        Android y SQL, y en la universidad estoy reforzando HTML y CSS.
-                    </p>
+                    <p data-es="Estudio Ingeniería en Ciberseguridad. Desde pequeño me gustó la informática, probé varias áreas y me quedé con la ciberseguridad por su complejidad y por la cantidad de campos que abarca.">I'm studying Cybersecurity Engineering. I've liked computing since I was a kid, I tried several areas and stayed with cybersecurity because of its complexity and the number of fields it covers.</p>
+                    <p data-es="Programo sobre todo en <em>Python</em>. Con él hice MontHunter, una herramienta que analiza binarios sospechosos: extrae indicadores de compromiso, aplica reglas YARA, calcula un puntaje de riesgo y puede ejecutar la muestra en un sandbox QEMU. También armé CyberShield, un sitio en <em>Django</em> con filtros, un formulario validado y un panel de administración. En ambos escribo pruebas automáticas.">I program mostly in <em>Python</em>. With it I built MontHunter, a tool that analyzes suspicious binaries: it extracts indicators of compromise, applies YARA rules, calculates a risk score and can run the sample in a QEMU sandbox. I also built CyberShield, a <em>Django</em> site with filters, a validated form and an admin panel. I write automated tests for both.</p>
+                    <p data-es="He trabajado además con TypeScript (NestJS en el backend y React en la interfaz), Kotlin en Android y SQL, y en la universidad estoy reforzando HTML y CSS.">I've also worked with TypeScript (NestJS on the backend and React on the front end), Kotlin on Android and SQL, and at university I'm strengthening my HTML and CSS.</p>
                 </article>
 
                 <aside class="datos-personales">
-                    <h3 class="datos-titulo">Datos Personales</h3>
+                    <h3 class="datos-titulo" data-es="Datos Personales">Personal Details</h3>
                     <ul class="datos-lista">
-                        <li><strong>Ciudad:</strong> <span>Concepcion, Chile</span></li>
+                        <li><strong data-es="Ciudad:">City:</strong> <span>Concepción, Chile</span></li>
                         <li><strong>Email:</strong> <span>victor.munoz.dev@protonmail.com</span></li>
-                        <li><strong>Carrera:</strong> <span>Ciberseguridad</span></li>
-                        <li><strong>Intereses:</strong> <span>Scripting, automatización, Gaming</span></li>
+                        <li><strong data-es="Carrera:">Degree:</strong> <span data-es="Ciberseguridad">Cybersecurity</span></li>
+                        <li><strong data-es="Intereses:">Interests:</strong> <span data-es="Scripting, automatización, Gaming">Scripting, automation, gaming</span></li>
                     </ul>
                 </aside>
             </div>
@@ -85,8 +72,8 @@
         <!-- proyectos personales -->
         <section class="seccion-proyectos" id="proyectos">
             <div class="proyectos-encabezado">
-                <h2 class="proyectos-titulo">Proyectos</h2>
-                <p class="proyectos-subtitulo">Algunos de mis trabajos</p>
+                <h2 class="proyectos-titulo" data-es="Proyectos">Projects</h2>
+                <p class="proyectos-subtitulo" data-es="Algunos de mis trabajos">Some of my work</p>
             </div>
             <div class="contenedor-proyectos">
                 <article class="tarjeta-proyecto">
@@ -95,16 +82,11 @@
                             <span class="emoji-icono">🛡️</span>
                         </div>
                         <figcaption class="proyecto-info">
-                            <span class="proyecto-categoria">Análisis de malware</span>
+                            <span class="proyecto-categoria" data-es="Análisis de malware">Malware analysis</span>
                             <h3 class="proyecto-nombre">MontHunter</h3>
-                            <p class="proyecto-descripcion">
-                                Herramienta de línea de comandos que analiza binarios e instaladores sospechosos.
-                                Extrae indicadores de compromiso, aplica reglas YARA y firmas con etiquetas MITRE
-                                ATT&amp;CK, calcula un puntaje de riesgo y genera un reporte HTML. Incluye un sandbox
-                                QEMU para el análisis dinámico.
-                            </p>
+                            <p class="proyecto-descripcion" data-es="Herramienta de línea de comandos que analiza binarios e instaladores sospechosos. Extrae indicadores de compromiso, aplica reglas YARA y firmas con etiquetas MITRE ATT&amp;CK, calcula un puntaje de riesgo y genera un reporte HTML. Incluye un sandbox QEMU para el análisis dinámico.">Command-line tool that analyzes suspicious binaries and installers. It extracts indicators of compromise, applies YARA rules and signatures tagged with MITRE ATT&amp;CK, calculates a risk score and generates an HTML report. It includes a QEMU sandbox for dynamic analysis.</p>
                             <p class="proyecto-tecnologias">Python · YARA · QEMU/KVM · pytest</p>
-                            <a href="https://github.com/Mont105/mont-hunter" class="proyecto-enlace">Ver repositorio &rarr;</a>
+                            <a href="https://github.com/Mont105/mont-hunter" class="proyecto-enlace" data-es="Ver repositorio &rarr;">View repository &rarr;</a>
                         </figcaption>
                     </figure>
                 </article>
@@ -115,15 +97,11 @@
                             <span class="emoji-icono">🌐</span>
                         </div>
                         <figcaption class="proyecto-info">
-                            <span class="proyecto-categoria">Desarrollo web</span>
+                            <span class="proyecto-categoria" data-es="Desarrollo web">Web development</span>
                             <h3 class="proyecto-nombre">CyberShield</h3>
-                            <p class="proyecto-descripcion">
-                                Sitio en Django para una empresa de servicios de ciberseguridad. Tiene un catálogo con
-                                filtros por categoría y etiqueta, un formulario de contacto con validaciones, un panel
-                                de administración y 22 pruebas automáticas.
-                            </p>
+                            <p class="proyecto-descripcion" data-es="Sitio en Django para una empresa de servicios de ciberseguridad. Tiene un catálogo con filtros por categoría y etiqueta, un formulario de contacto con validaciones, un panel de administración y 22 pruebas automáticas.">Django site for a cybersecurity services company. It has a catalog with filters by category and tag, a contact form with validation, an admin panel and 22 automated tests.</p>
                             <p class="proyecto-tecnologias">Python · Django · SQLite</p>
-                            <a href="https://github.com/Mont105/cybershield-django" class="proyecto-enlace">Ver repositorio &rarr;</a>
+                            <a href="https://github.com/Mont105/cybershield-django" class="proyecto-enlace" data-es="Ver repositorio &rarr;">View repository &rarr;</a>
                         </figcaption>
                     </figure>
                 </article>
@@ -133,15 +111,15 @@
         <!-- certificados -->
         <section class="seccion-certificados" id="certificados">
             <div class="certificados-encabezado">
-                <h2 class="certificados-titulo">Certificados</h2>
-                <p class="certificados-subtitulo">Acreditaciones y formación</p>
+                <h2 class="certificados-titulo" data-es="Certificados">Certificates</h2>
+                <p class="certificados-subtitulo" data-es="Acreditaciones y formación">Accreditations and training</p>
             </div>
 
-            <h3 class="habilidades-categoria">Informática</h3>
+            <h3 class="habilidades-categoria" data-es="Informática">Computing</h3>
             <div class="contenedor-certificados">
                 <article class="tarjeta-certificado">
-                    <p class="certificado-nombre">Certificado en Desarrollo de Aplicaciones Iniciales</p>
-                    <p class="certificado-detalle">Inacap, 162 horas, 2026. Verificable en inacap.cl.</p>
+                    <p class="certificado-nombre" data-es="Certificado en Desarrollo de Aplicaciones Iniciales">Certificate in Introductory Application Development</p>
+                    <p class="certificado-detalle" data-es="Inacap, 162 horas, 2026. Verificable en inacap.cl.">Inacap, 162 hours, 2026. Verifiable at inacap.cl.</p>
                 </article>
             </div>
         </section>
@@ -151,49 +129,50 @@
     <!-- seccion de contacto -->
     <section class="seccion-contacto" id="contacto">
         <div class="contacto-encabezado">
-            <h2 class="contacto-titulo">Contacto</h2>
-            <p class="contacto-subtitulo">Envíame un mensaje</p>
+            <h2 class="contacto-titulo" data-es="Contacto">Contact</h2>
+            <p class="contacto-subtitulo" data-es="Envíame un mensaje">Send me a message</p>
         </div>
 
         <div class="contacto-contenido">
             <form class="formulario-contacto" action="#" data-destino="victor.munoz.dev@protonmail.com">
                 <div class="formulario-fila">
                     <div class="formulario-grupo">
-                        <label for="nombre" class="formulario-etiqueta">Nombre completo</label>
-                        <input type="text" id="nombre" name="nombre" class="formulario-campo" placeholder="Tu nombre"
-                            required minlength="2">
+                        <label for="nombre" class="formulario-etiqueta" data-es="Nombre completo">Full name</label>
+                        <input type="text" id="nombre" name="nombre" class="formulario-campo" placeholder="Your name"
+                            data-es-placeholder="Tu nombre" required minlength="2">
                     </div>
                     <div class="formulario-grupo">
-                        <label for="email" class="formulario-etiqueta">Correo electrónico</label>
-                        <input type="email" id="email" name="email" class="formulario-campo" placeholder="tu@email.com"
-                            required>
+                        <label for="email" class="formulario-etiqueta" data-es="Correo electrónico">Email address</label>
+                        <input type="email" id="email" name="email" class="formulario-campo" placeholder="you@email.com"
+                            data-es-placeholder="tu@email.com" required>
                     </div>
                 </div>
 
                 <div class="formulario-grupo">
-                    <label for="asunto" class="formulario-etiqueta">Asunto</label>
+                    <label for="asunto" class="formulario-etiqueta" data-es="Asunto">Subject</label>
                     <select id="asunto" name="asunto" class="formulario-campo" required>
-                        <option value="" disabled selected>Selecciona un asunto</option>
-                        <option value="consulta">Consulta general</option>
-                        <option value="proyecto">Propuesta de proyecto</option>
-                        <option value="colaboracion">Colaboración</option>
-                        <option value="otro">Otro</option>
+                        <option value="" disabled selected data-es="Selecciona un asunto">Select a subject</option>
+                        <option value="consulta" data-es="Consulta general">General inquiry</option>
+                        <option value="proyecto" data-es="Propuesta de proyecto">Project proposal</option>
+                        <option value="colaboracion" data-es="Colaboración">Collaboration</option>
+                        <option value="otro" data-es="Otro">Other</option>
                     </select>
                 </div>
 
                 <div class="formulario-grupo">
-                    <label for="mensaje" class="formulario-etiqueta">Mensaje</label>
+                    <label for="mensaje" class="formulario-etiqueta" data-es="Mensaje">Message</label>
                     <textarea id="mensaje" name="mensaje" class="formulario-campo formulario-textarea"
-                        placeholder="Escribe tu mensaje aquí..." required minlength="10"></textarea>
+                        placeholder="Write your message here..." data-es-placeholder="Escribe tu mensaje aquí..."
+                        required minlength="10"></textarea>
                 </div>
 
-                <button type="submit" class="formulario-boton">Enviar mensaje</button>
-                <p class="formulario-nota">Se abrirá tu aplicación de correo con el mensaje listo para enviar.</p>
+                <button type="submit" class="formulario-boton" data-es="Enviar mensaje">Send message</button>
+                <p class="formulario-nota" data-es="Se abrirá tu aplicación de correo con el mensaje listo para enviar.">Your email app will open with the message ready to send.</p>
             </form>
 
             <!-- tarjeta de informacion de contacto -->
             <aside class="contacto-info">
-                <h3 class="contacto-info-titulo">Información de contacto</h3>
+                <h3 class="contacto-info-titulo" data-es="Información de contacto">Contact information</h3>
                 <ul class="contacto-lista">
                     <li class="contacto-item">
                         <span class="contacto-icono">📧</span>
@@ -214,12 +193,7 @@
 
     <!-- pie de pagina -->
     <footer class="pie-pagina">
-        <div class="pie-contenido">
-            <div class="pie-redes">
-                <a href="https://github.com/Mont105" class="pie-red-enlace">GH</a>
-            </div>
-        </div>
-        <p class="pie-copyright">&copy; 2026 Victor Muñoz. Todos los derechos reservados.</p>
+        <p class="pie-copyright" data-es="&copy; 2026 Victor Muñoz. Todos los derechos reservados.">&copy; 2026 Victor Muñoz. All rights reserved.</p>
     </footer>
 
     <script src="script.js" defer></script>

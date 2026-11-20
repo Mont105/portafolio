@@ -1,33 +1,33 @@
-# Portafolio
+# Portfolio
 
-Sitio estático con mi portafolio de ciberseguridad y desarrollo. Presenta quién soy, dos proyectos con su repositorio, mi certificación en informática y un formulario de contacto.
+Static site with my cybersecurity and development portfolio. It shows who I am, two projects with their repositories, my computing certificate and a contact form. The page is in English by default, with an EN/ES switch in the top bar.
 
-## Contenido
+## Contents
 
-- Presentación y "Sobre mí".
-- Proyectos: [MontHunter](https://github.com/Mont105/mont-hunter), una herramienta de análisis de malware en Python, y [CyberShield](https://github.com/Mont105/cybershield-django), un sitio hecho con Django.
-- Certificados.
-- Contacto: el formulario abre el cliente de correo con el mensaje ya escrito.
+- Introduction and "About me".
+- Projects: [MontHunter](https://github.com/Mont105/mont-hunter), a malware analysis tool written in Python, and [CyberShield](https://github.com/Mont105/cybershield-django), a site built with Django.
+- Certificates.
+- Contact: the form opens the visitor's email client with the message already written.
 
-## Tecnologías
+## Technologies
 
-- HTML5 con etiquetas semánticas.
-- CSS3 con gradientes, flexbox, grid, animaciones y diseño adaptable a móviles mediante media queries.
-- JavaScript para el formulario de contacto (`script.js`).
-- Tipografías de Google Fonts.
+- HTML5 with semantic tags.
+- CSS3 with gradients, flexbox, grid, animations and a mobile-friendly layout through media queries.
+- JavaScript for the language switch and the contact form (`script.js`).
+- Google Fonts typefaces.
 
-## Estructura
+## Structure
 
-- `index.html`: el contenido de la página, dividido en secciones comentadas.
-- `styles.css`: los estilos, en el mismo orden que el HTML.
-- `script.js`: el envío del formulario por correo.
-- `images/`: la foto de perfil.
+- `index.html`: the page content, split into commented sections. Each translatable element keeps its Spanish text in a `data-es` attribute.
+- `styles.css`: the styles, in the same order as the HTML.
+- `script.js`: the EN/ES switch and the form submission by email.
+- `images/`: the profile photo.
 
-## Cómo ejecutarlo
+## How to run it
 
-1. Descarga o clona el repositorio.
-2. Abre `index.html` en cualquier navegador.
+1. Download or clone the repository.
+2. Open `index.html` in any browser.
 
-No necesita servidor. Para que el formulario funcione, el equipo del visitante debe tener una aplicación de correo configurada.
+No server needed. For the form to work, the visitor's computer must have an email app configured.
 
 © 2026 Victor Muñoz
